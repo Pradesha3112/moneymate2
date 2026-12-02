@@ -1,0 +1,41 @@
+<p>POST</p>
+<form id="form1" name="form1" method="post" action="/finc">
+  <p>INPUT</p>
+  <p>
+    <label>AMOUNT
+        {% if res1 %}
+    <input type="text" name="textfield" value = "{{ res1[0] }}" />
+    {% endif %}
+    </label>
+  </p>
+  <p>
+    <label>REASON
+        {% if res1 %}
+    <input type="text" name="textfield2" value="{{ res1[1] }}" />
+    {% endif %}
+    </label>
+</p>
+  <p>
+    <label>
+    <input type="submit" name="Submit" value="Submit" />
+    </label>
+  </p>
+</form>
+<form id="form3" name="form3" method="get" action="/feed">
+  <label>
+  <input type="submit" name="Submit3" value="FEED" />
+  </label>
+  <table>
+    {% for i in res %}
+    <tr>
+      <td>{{ i[2] }}</td>
+      <td>{{ i[3] }}</td>
+    </tr>
+    {% endfor %}
+    </tr>
+  </table>
+</form>
+
+
+  
+<a href="/"><button>BACK TO HOME</button></a>

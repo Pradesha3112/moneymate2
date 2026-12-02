@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<p>INCOME </p>
+<form name="form1" method="post" action="/inc">
+  <label>ENTER INCOME
+  <input type="text" name="textfield">
+  </label>
+  <p>
+    <label>ENTER REASON
+    <input type="text" name="textfield4">
+    </label>
+  </p>
+  <p>
+    <label>
+    <input type="submit" name="Submit" value="Submit">
+    </label>
+ 
+  </p>
+  <p>&nbsp;</p>
+</form>
+<form name="form2" method="post" action="/exp">
+  <p>EXPENSE</p>
+  <p>
+    <label>ENTER EXPENSE
+    <input type="text" name="textfield2">
+    </label>
+  </p>
+  <p>
+    <label>ENTER REASON
+    <input type="text" name="textfield5">
+    </label>
+  </p>
+  <p>
+    <label>
+    <label>
+    <input type="submit" name="Submit2" value="Submit">
+    </label>
+</p>
+  
+</form>
+
+  <label>OUTPUT
+
+  {% if res %}
+  <input type="text" name="textfield3" value = "{{ res[0] }}">
+  {% endif %}
+
+  </label>
+  
+<a href="/hist"><button>History</button></a>
+</body>
+
+<a href="/logout" class="logout-btn">Logout</a>
+<a href="/other" >other feed</a>
+</html>

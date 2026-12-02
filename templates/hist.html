@@ -1,0 +1,20 @@
+<p>HISTORY</p>
+  <form name="form3" method="post" action="/hist">
+    <p>
+    </p>
+    <table width="1000" border="2">
+      {% for i in ans %}
+      <tr>
+      <td>{{ i[0] }}</td>
+        <td>{{ i[1] }}</td>
+        <td>{{ i[2] }}</td>
+        <td>{{ i[3] }} </td>
+      </tr>
+      {% endfor %}
+    </table>
+    <p>&nbsp;</p>
+  </form>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  
+<a href="/"><button>BACK TO HOME</button></a>
